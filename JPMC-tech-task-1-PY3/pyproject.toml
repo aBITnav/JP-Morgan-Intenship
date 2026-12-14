@@ -1,8 +1,9 @@
 [tool.poetry]
 name = "runner"
 version = "0.1.0"
-description = ""
-authors = ["Your Name <you@example.com>"]
+description = "JPMorgan Chase Software Engineering Virtual Experience - Task 1 (Financial Data Feeds)"
+authors = ["Abhinav Jha <abhinav98jha@gmail.com>"]
+license = "MIT"
 
 [tool.poetry.dependencies]
 python = "^3.7"
